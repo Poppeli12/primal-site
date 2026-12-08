@@ -1,0 +1,86 @@
+/* PRIMAL – terrain and map theme for the whole site: contour lines, map grid, pins and dashed routes. */
+
+/* ---------------------------------------------------------------- terrain under every section */
+.band { position: relative; isolation: isolate; }
+.band::before,
+.band::after,
+.page-hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; z-index: -1; }
+/* Contour lines of the terrain (same drawing as the hero), placed differently in each section. */
+.band::before { background: url('img/topo.svg') 0 0 / 1600px auto repeat; opacity: 0.09; }
+.band:nth-of-type(3n)::before { background-position: -420px -260px; transform: scaleX(-1); }
+.band:nth-of-type(3n + 1)::before { background-position: -900px -120px; }
+.band:nth-of-type(3n + 2)::before { background-position: -200px -520px; transform: scaleY(-1); }
+/* The map grid. */
+.band::after,
+.page-hero::after {
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.045) 0 2px, transparent 2px 120px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.045) 0 2px, transparent 2px 120px);
+}
+.night::before { opacity: 0.06; }
+
+/* ---------------------------------------------------------------- map pin numbers */
+.pin-no { --s: 58px; flex: none; width: var(--s); height: var(--s); display: inline-grid; place-items: center; background: #fff; color: var(--violet); border-radius: 50% 50% 50% 0; transform: rotate(-45deg); box-shadow: 0 6px 16px rgba(23, 19, 33, 0.3); }
+.pin-no b { transform: rotate(45deg); font-weight: 800; font-style: italic; font-size: calc(var(--s) * 0.48); line-height: 1; }
+.pin-no.sm { --s: 42px; box-shadow: none; background: var(--violet); color: #fff; }
+.sec-head { display: flex; align-items: center; gap: 20px; margin-bottom: 16px; }
+.sec-head .h2 { margin: 0; }
+
+/* A dashed route between two sections, walked by the dashes. */
+.route-line { position: relative; height: 64px; margin: -24px 0 28px; }
+.route-line svg { width: 100%; height: 100%; overflow: visible; }
+.route-line path { fill: none; stroke: var(--lavender); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 2 16; vector-effect: non-scaling-stroke; animation: walk 2.4s linear infinite; opacity: 0.8; }
+.route-line .wp { position: absolute; top: 50%; width: 18px; height: 18px; margin-top: -9px; border-radius: 50%; background: #fff; border: 4px solid var(--violet); }
+.route-line .wp.a { left: 1%; }
+.route-line .wp.b { right: 1%; }
+@keyframes walk { to { stroke-dashoffset: -36; } }
+
+/* ---------------------------------------------------------------- overview: the whole idea at a glance */
+.overview .intro { margin-bottom: 28px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.fact { display: flex; gap: 16px; align-items: flex-start; background: var(--paper); color: var(--ink); border-radius: var(--r-lg); padding: 22px; }
+.fact h3 { font-size: 24px; font-weight: 800; margin-bottom: 6px; }
+.fact p { font-size: 19px; font-weight: 600; }
+.sub-h { font-size: clamp(26px, 4vw, 34px); font-weight: 800; font-style: italic; margin: 52px 0 18px; }
+
+.phases { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; counter-reset: none; }
+.phase { position: relative; background: var(--paper); color: var(--ink); border-radius: var(--r-lg); padding: 22px; }
+/* The dashed route from one phase to the next. */
+.phase:not(:last-child)::after { content: ''; position: absolute; top: 42px; right: -28px; width: 28px; border-top: 4px dotted #fff; }
+.phase-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.phase-ic { font-size: 30px; color: var(--violet); }
+.phase h4 { font-size: 24px; font-weight: 800; }
+.phase ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.phase ul li { position: relative; padding-left: 22px; font-size: 19px; font-weight: 600; }
+.phase ul li::before { content: ''; position: absolute; left: 2px; top: 0.55em; width: 10px; height: 10px; border-radius: 50%; background: var(--violet); }
+
+.jump { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.jump a { display: flex; align-items: center; gap: 16px; background: var(--paper); color: var(--ink); text-decoration: none; border-radius: var(--r-md); padding: 14px 18px; font-size: 21px; font-weight: 800; transition: transform 0.15s ease, background 0.15s ease; }
+.jump a:hover { transform: translateY(-2px); background: #fff; }
+.jump-ic { margin-left: auto; color: var(--violet); font-size: 24px; }
+
+/* ---------------------------------------------------------------- mode cards in plain words */
+.mode-part { display: grid; gap: 4px; }
+.mode-part h4 { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 800; color: var(--violet); }
+.mode-part h4 .ic, .mode-part h4 .ion { font-size: 22px; }
+.mode-part p { font-size: 18px; font-weight: 600; }
+.mode-lead { margin-bottom: 28px; }
+.mode-title { margin-bottom: 18px; }
+
+/* Rule section titles get a pin, like places on the map. */
+.section-title { display: flex; align-items: center; gap: 14px; }
+.section-title::before { content: ''; flex: none; width: 30px; height: 30px; background: #fff; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); box-shadow: inset 0 0 0 9px #fff, inset 0 0 0 30px var(--violet); }
+
+@media (max-width: 860px) {
+  .phases { grid-template-columns: 1fr; gap: 24px; }
+  .phase:not(:last-child)::after { top: auto; bottom: -24px; right: auto; left: 40px; width: 0; height: 24px; border-top: 0; border-left: 4px dotted #fff; }
+  .sec-head { gap: 16px; }
+  .pin-no { --s: 48px; }
+  .pin-no.sm { --s: 38px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .route-line path { animation: none; }
+}
+
+/* Room between a note box and the next numbered heading. */
+.band > .wrap > .callout + .sec-head { margin-top: 48px; }

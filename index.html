@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRIMAL – ulkona pelattava jahtipeli</title>
+<meta name="description" content="PRIMAL on mobiilipeli, jota pelataan ulkona kavereiden kanssa. Saalistajat jahtaavat, saaliit pakenevat, ja puhelin näyttää kartan.">
+<meta name="theme-color" content="#542D83">
+<meta property="og:title" content="PRIMAL – ulkona pelattava jahtipeli">
+<meta property="og:description" content="PRIMAL on mobiilipeli, jota pelataan ulkona kavereiden kanssa. Saalistajat jahtaavat, saaliit pakenevat, ja puhelin näyttää kartan.">
+<meta property="og:image" content="https://poppeli12.github.io/primal-site/assets/img/app-icon.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,500;0,600;0,700;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/motion.css">
+<link rel="stylesheet" href="assets/map.css">
+<link rel="stylesheet" href="assets/studio.css">
+<link rel="stylesheet" href="assets/icons.css">
+<script>if (location.protocol === 'file:') document.write('<link rel="stylesheet" href="assets/icons-local.css">')</script>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Siirry sisältöön</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="index.html" aria-label="PRIMAL etusivu"><img src="assets/img/logo.png" alt="PRIMAL" width="746" height="163"></a>
+    <a class="by-studio" href="snowline.html" aria-label="Tekijä: Snowline Games"><span>by</span><img src="assets/img/brand/snowline-word-white.png" alt="Snowline Games" width="1074" height="124"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav"><span class="ion " aria-hidden="true">&#62545;</span><span>Valikko</span></button>
+    <nav id="nav" class="nav"><a href="index.html" aria-current="page">Etusivu</a><a href="saannot.html">Säännöt</a><a href="elaimet.html">Eläimet</a><a href="turvallisuus.html">Turvallisuus</a><a href="snowline.html">Snowline Games</a><a class="nav-cta" href="index.html#lataa">Lataa</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="hero-in">
+    <div class="hero-text">
+      <a class="studio-kicker" href="snowline.html" aria-label="Snowline Games esittää">
+        <span class="sk-mark"><img src="assets/img/brand/snowline-mark-white.png" alt="" width="809" height="481"><i class="sk-shine"></i></span>
+        <span class="sk-line"></span>
+        <span class="sk-text"><img class="sk-word" src="assets/img/brand/snowline-word-white.png" alt="" width="1074" height="124"><b>Games esittää</b></span>
+      </a>
+      <h1>Hippaa ulkona <em>puhelimen kanssa.</em></h1>
+      <p class="lead">PRIMAL on mobiilipeli, jota pelataan kavereiden kanssa puistossa, metsässä tai pihalla. Puhelin näyttää kartan, roolit ja pelin tapahtumat. Te juoksette, ja kiinni otetaan oikeasti koskettamalla.</p>
+      <div class="hero-cta">
+        <a class="btn light" href="#lyhyesti"><span class="ion " aria-hidden="true">&#62083;</span>Näin peli toimii</a>
+        <a class="btn ghost" href="saannot.html"><span class="ic gi-scroll " aria-hidden="true"></span>Säännöt</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="chase" viewBox="0 0 500 450" preserveAspectRatio="xMidYMid meet" data-chase="2" data-r="13" data-sw="4"></svg>
+      <div class="eye-wrap"><img class="eye" src="assets/img/eye.png" alt="" width="815" height="596"></div>
+      <span class="float f1"><i class="ping t-predators"></i><span class="disc t-predators xl"><span class="ic gi-headWolf " aria-hidden="true"></span></span></span>
+      <span class="float f2"><i class="ping t-prey"></i><span class="disc t-prey xl"><span class="ic gi-headHare " aria-hidden="true"></span></span></span>
+      <span class="float f3"><i class="ping t-predators"></i><span class="disc t-predators lg"><span class="ic gi-headBear " aria-hidden="true"></span></span></span>
+      <span class="float f4"><i class="ping t-prey"></i><span class="disc t-prey lg"><span class="ic gi-headDeer " aria-hidden="true"></span></span></span>
+    </div>
+  </div>
+  <div class="paw-trail hero-trail" style="--n:16" aria-hidden="true"><i class="print" style="left:2.0%;top:40.0%;--i:0;--r:113deg"></i><i class="print" style="left:8.3%;top:66.5%;--i:1;--r:127deg"></i><i class="print" style="left:14.5%;top:51.9%;--i:2;--r:104deg"></i><i class="print" style="left:20.8%;top:75.2%;--i:3;--r:109deg"></i><i class="print" style="left:27.1%;top:55.9%;--i:4;--r:78deg"></i><i class="print" style="left:33.3%;top:73.9%;--i:5;--r:81deg"></i><i class="print" style="left:39.6%;top:49.4%;--i:6;--r:56deg"></i><i class="print" style="left:45.9%;top:63.3%;--i:7;--r:68deg"></i><i class="print" style="left:52.1%;top:36.7%;--i:8;--r:52deg"></i><i class="print" style="left:58.4%;top:50.6%;--i:9;--r:72deg"></i><i class="print" style="left:64.7%;top:26.1%;--i:10;--r:65deg"></i><i class="print" style="left:70.9%;top:44.1%;--i:11;--r:94deg"></i><i class="print" style="left:77.2%;top:24.8%;--i:12;--r:93deg"></i><i class="print" style="left:83.5%;top:48.1%;--i:13;--r:120deg"></i><i class="print" style="left:89.7%;top:33.5%;--i:14;--r:111deg"></i><i class="print" style="left:96.0%;top:60.0%;--i:15;--r:129deg"></i></div>
+</section>
+
+<section class="band overview" id="lyhyesti">
+  <div class="wrap">
+    <h2 class="h2">PRIMAL lyhyesti</h2>
+    <p class="intro">Tässä on koko idea yhdellä silmäyksellä. Alempana jokainen asia käydään läpi tarkemmin.</p>
+    <div class="facts"><div class="fact"><span class="disc t-brand md"><span class="ic gi-forest " aria-hidden="true"></span></span><div><h3>Mikä se on?</h3><p>Hippa, jota pelataan ulkona. Te juoksette oikeassa maastossa, ja puhelin hoitaa kartan ja säännöt.</p></div></div><div class="fact"><span class="disc t-brand md"><span class="ic gi-group " aria-hidden="true"></span></span><div><h3>Kenen kanssa?</h3><p>Kavereiden kanssa. Pelaajia voi olla 1⁠–⁠30 pelimuodosta riippuen.</p></div></div><div class="fact"><span class="disc t-brand md"><span class="ic gi-map " aria-hidden="true"></span></span><div><h3>Missä?</h3><p>Puistossa, metsässä tai pihalla. Pelin isäntä merkitsee pelialueen kartalle.</p></div></div><div class="fact"><span class="disc t-brand md"><span class="ic gi-phone " aria-hidden="true"></span></span><div><h3>Mitä tarvitaan?</h3><p>Puhelin, nettiyhteys ja PRIMAL-sovellus. Tiliä ei tarvita.</p></div></div><div class="fact"><span class="disc t-brand md"><span class="ic gi-stopwatch " aria-hidden="true"></span></span><div><h3>Kauanko kestää?</h3><p>Isäntä päättää. Tavallinen peli kestää 10⁠–⁠30 minuuttia.</p></div></div><div class="fact"><span class="disc t-brand md"><span class="ic gi-checkShield " aria-hidden="true"></span></span><div><h3>Miten kiinni otetaan?</h3><p>Koskettamalla. Kiinni jäänyt näyttää koodinsa, ja kiinniottaja syöttää sen puhelimeensa.</p></div></div></div>
+
+    <h3 class="sub-h">Peli kolmessa vaiheessa</h3>
+    <ol class="phases"><li class="phase"><div class="phase-head"><span class="pin-no sm" aria-hidden="true"><b>1</b></span><span class="ic gi-map phase-ic" aria-hidden="true"></span><h4>Ennen peliä</h4></div><ul><li>Yksi pelaajista on isäntä. Hän valitsee pelimuodon ja merkitsee pelialueen kartalle.</li><li>Muut liittyvät peliin kuuden merkin koodilla.</li><li>Peli arpoo jokaiselle joukkueen ja usein myös eläimen.</li></ul></li><li class="phase"><div class="phase-head"><span class="pin-no sm" aria-hidden="true"><b>2</b></span><span class="ic gi-pin phase-ic" aria-hidden="true"></span><h4>Pelin aikana</h4></div><ul><li>Kaikki juoksevat pelialueella. Kartalla näet itsesi ja oman joukkueesi.</li><li>Eläimen kyvyillä voit esimerkiksi paljastaa tai piilottaa pelaajia.</li><li>Kiinni otetaan koskettamalla ja koodilla.</li></ul></li><li class="phase"><div class="phase-head"><span class="pin-no sm" aria-hidden="true"><b>3</b></span><span class="ic gi-trophy phase-ic" aria-hidden="true"></span><h4>Pelin jälkeen</h4></div><ul><li>Peli päättyy kaikilla yhtä aikaa.</li><li>Näet voittajan, pelin parhaan pelaajan ja omat pisteesi.</li><li>Kaikkien reitit näkyvät kartalla.</li></ul></li></ol>
+
+    <h3 class="sub-h">Tällä sivulla</h3>
+    <ol class="jump"><li><a href="#peli"><span class="pin-no sm" aria-hidden="true"><b>1</b></span><span>Yksi peli alusta loppuun</span><span class="ion jump-ic" aria-hidden="true">&#61741;</span></a></li><li><a href="#ruutu"><span class="pin-no sm" aria-hidden="true"><b>2</b></span><span>Mitä puhelimessa näkyy</span><span class="ion jump-ic" aria-hidden="true">&#61741;</span></a></li><li><a href="#pelimuodot"><span class="pin-no sm" aria-hidden="true"><b>3</b></span><span>Viisi pelimuotoa</span><span class="ion jump-ic" aria-hidden="true">&#61741;</span></a></li><li><a href="#elaimet"><span class="pin-no sm" aria-hidden="true"><b>4</b></span><span>Eläimet ja kyvyt</span><span class="ion jump-ic" aria-hidden="true">&#61741;</span></a></li><li><a href="#sovellus"><span class="pin-no sm" aria-hidden="true"><b>5</b></span><span>Sovellus kohta kohdalta</span><span class="ion jump-ic" aria-hidden="true">&#61741;</span></a></li><li><a href="#hyva-tietaa"><span class="pin-no sm" aria-hidden="true"><b>6</b></span><span>Turvallisuus</span><span class="ion jump-ic" aria-hidden="true">&#61741;</span></a></li><li><a href="#kysyttya"><span class="pin-no sm" aria-hidden="true"><b>7</b></span><span>Usein kysyttyä</span><span class="ion jump-ic" aria-hidden="true">&#61741;</span></a></li></ol>
+  </div>
+</section>
+
+<section class="band dark flow-band" id="peli">
+  <div class="wrap">
+    <div class="route-line" aria-hidden="true"><svg viewBox="0 0 1000 80" preserveAspectRatio="none"><path d="M20 40 C 180 0 300 80 480 40 S 800 0 980 40"/></svg><i class="wp a"></i><i class="wp b"></i></div>
+    <div class="sec-head"><span class="pin-no" aria-hidden="true"><b>1</b></span><h2 class="h2">Yksi peli alusta loppuun</h2></div><p class="intro">Näin yksi peli etenee. Jokainen kuva näyttää, miltä vaihe näyttää sovelluksessa.</p>
+    <ol class="game-flow">
+<li class="flow-phone">
+<div class="mini-phone" aria-hidden="true"><div class="mini-screen"><div class="scr scr-settings" data-settings>
+<b class="scr-title">Asetukset</b>
+<div class="chips"><span>Nopea</span><span class="on">Normaali</span><span>Iso alue</span></div>
+<div class="srow"><span class="ic gi-stopwatch " aria-hidden="true"></span><span>Pelin kesto</span><b>30 min</b></div>
+<div class="srow"><span class="ic gi-wolf red-ic" aria-hidden="true"></span><span>Saalistajia</span><b>2</b></div>
+<div class="srow"><span class="ic gi-radar " aria-hidden="true"></span><span>Saaliit paljastuvat</span><i class="sw on"></i></div>
+<div class="srow"><span class="ic gi-zone " aria-hidden="true"></span><span>Myrsky</span><i class="sw on"></i></div>
+<div class="srow"><span class="ic gi-card " aria-hidden="true"></span><span>Valitse eläin kahdesta</span><i class="sw"></i></div>
+</div></div></div>
+<div class="flow-cap"><span class="flow-no">1</span><div><h3>Isäntä valitsee asetukset</h3><p>Isäntä valitsee valmiin tason tai säätää arvot itse. Hän voi myös laittaa sääntöjä päälle tai pois.</p></div></div>
+</li>
+<li class="flow-phone">
+<div class="mini-phone" aria-hidden="true"><div class="mini-screen"><div class="scr scr-lobby" data-lobby>
+<b class="scr-title">Pelin koodi</b>
+<div class="lcode"><span style="--i:0">K</span><span style="--i:1">7</span><span style="--i:2">P</span><span style="--i:3">4</span><span style="--i:4">X</span><span style="--i:5">A</span></div>
+<ul class="lplayers"><li style="--i:0"><span class="disc sm t-brand"><span class="ic gi-headSquirrel " aria-hidden="true"></span></span>Aino<em>Isäntä</em></li><li style="--i:1"><span class="disc sm t-brand"><span class="ic gi-headBear " aria-hidden="true"></span></span>Eetu</li><li style="--i:2"><span class="disc sm t-brand"><span class="ic gi-headDeer " aria-hidden="true"></span></span>Siiri</li><li style="--i:3"><span class="disc sm t-brand"><span class="ic gi-headWolf " aria-hidden="true"></span></span>Leo</li><li style="--i:4"><span class="disc sm t-brand"><span class="ic gi-headHare " aria-hidden="true"></span></span>Noora</li><li style="--i:5"><span class="disc sm t-brand"><span class="ic gi-headLynx " aria-hidden="true"></span></span>Onni</li></ul>
+<span class="scr-btn">Aloita peli</span>
+</div></div></div>
+<div class="flow-cap"><span class="flow-no">2</span><div><h3>Kaverit liittyvät koodilla</h3><p>Peli saa kuuden merkin koodin. Kaverit kirjoittavat sen sovellukseen, eikä tiliä tarvita.</p></div></div>
+</li>
+<li class="flow-phone">
+<div class="mini-phone" aria-hidden="true"><div class="mini-screen"><div class="scr scr-reveal" data-reveal>
+<div class="hold"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" class="hold-bg"/><circle cx="50" cy="50" r="44" class="hold-fg"/></svg><span class="hold-paw"></span></div>
+<b class="hold-text">Pidä tassua 5 s</b>
+<div class="you t-predators"><span class="role-label">SINÄ OLET</span><span class="disc xl"><span class="ic gi-headLynx " aria-hidden="true"></span></span><b>Ilves</b><span class="role-team">Saalistajat</span></div>
+</div></div></div>
+<div class="flow-cap"><span class="flow-no">3</span><div><h3>Roolit arvotaan</h3><p>Jokainen pitää tassua painettuna 5 sekuntia. Sen jälkeen näet joukkueesi ja eläimesi.</p></div></div>
+</li>
+<li class="flow-phone">
+<div class="mini-phone" aria-hidden="true"><div class="mini-screen"><div class="scr scr-code"><div class="code-stage">
+<b class="code-title">Syötä saaliin koodi</b>
+<div class="code" data-code><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="keypad"><span data-k="1">1</span><span data-k="2">2</span><span data-k="3">3</span><span data-k="4">4</span><span data-k="5">5</span><span data-k="6">6</span><span data-k="7">7</span><span data-k="8">8</span><span data-k="9">9</span><span class="blank"></span><span data-k="0">0</span><span class="blank"></span></div>
+<span class="stamp">NAPATTU</span></div></div></div></div>
+<div class="flow-cap"><span class="flow-no">4</span><div><h3>Nappaus koodilla</h3><p>Saalistaja koskettaa saalista. Saalis näyttää koodinsa, ja saalistaja syöttää sen.</p></div></div>
+</li>
+<li class="flow-phone">
+<div class="mini-phone" aria-hidden="true"><div class="mini-screen"><div class="scr scr-results" data-results>
+<b class="win t-predators"><span class="ic gi-trophy " aria-hidden="true"></span>Saalistajat voittivat</b>
+<div class="podium"><div class="pod p1"><span class="disc md t-prey"><span class="ic gi-headHare " aria-hidden="true"></span></span><b>Eetu</b><i>2</i></div><div class="pod p0"><span class="disc md t-predators"><span class="ic gi-headWolf " aria-hidden="true"></span></span><b>Aino</b><i>1</i></div><div class="pod p2"><span class="disc md t-predators"><span class="ic gi-headLynx " aria-hidden="true"></span></span><b>Siiri</b><i>3</i></div></div>
+<div class="mvp"><span class="ic gi-trophy " aria-hidden="true"></span><div><b>PELIN MVP</b><span>Aino · 3 nappausta</span></div></div>
+<div class="pts">+<b data-count="240">0</b> pistettä</div>
+</div></div></div>
+<div class="flow-cap"><span class="flow-no">5</span><div><h3>Tulokset</h3><p>Näet voittajan, omat pisteesi ja pelin parhaan pelaajan eli MVP:n.</p></div></div>
+</li>
+</ol>
+  </div>
+</section>
+
+<section class="band ingame" id="ruutu">
+  <div class="wrap split">
+    <div class="split-text">
+      <div class="route-line" aria-hidden="true"><svg viewBox="0 0 1000 80" preserveAspectRatio="none"><path d="M20 40 C 180 0 300 80 480 40 S 800 0 980 40"/></svg><i class="wp a"></i><i class="wp b"></i></div>
+      <div class="sec-head"><span class="pin-no" aria-hidden="true"><b>2</b></span><h2 class="h2">Mitä puhelimessa näkyy</h2></div><p class="intro">Pelin aikana puhelimessa on kartta. Kuvassa punainen piste on saalistaja ja vihreä piste on saalis. Punainen jahtaa vihreää.</p>
+      <ul class="feat-list">
+        <li><span class="disc t-brand md"><span class="ic gi-map " aria-hidden="true"></span></span><div><h3>Kartta</h3><p>Näet itsesi, oman joukkueesi ja pelialueen. Vastustajat näet vain silloin, kun säännöt sen sallivat.</p></div></li>
+        <li><span class="disc t-brand md"><span class="ic gi-radar " aria-hidden="true"></span></span><div><h3>Paljastukset</h3><p>Saalistajat näkevät saaliit hetken ajan tietyin välein. Piste jää kartalle siihen kohtaan, jossa saalis oli.</p></div></li>
+        <li><span class="disc t-brand md"><span class="ic gi-claw " aria-hidden="true"></span></span><div><h3>Kyvyt</h3><p>Kun joku käyttää eläimensä kykyä, kaikki pelaajat saavat siitä ilmoituksen.</p></div></li>
+        <li><span class="disc t-brand md"><span class="ic gi-zone " aria-hidden="true"></span></span><div><h3>Myrsky</h3><p>Jos myrsky on päällä, pelialue pienenee pelin aikana. Myrsky näkyy kartalla keltaisena ympyränä.</p></div></li>
+      </ul>
+    </div>
+    <div class="phone-col"><div class="phone-wrap" aria-hidden="true"><div class="phone"><div class="screen">
+<svg class="gmap" viewBox="0 0 300 600" preserveAspectRatio="xMidYMid slice">
+  <rect width="300" height="600" fill="#2B1546"/>
+  <g stroke="#4A2C70" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-20 160 C 80 140 160 220 320 190"/><path d="M90 -20 C 110 160 60 360 120 620"/><path d="M-20 470 C 120 430 200 520 320 480"/></g>
+  <g stroke="#3A2160" stroke-width="2" fill="none"><path d="M180 60 c40 10 60 60 30 90 c-30 30 -80 10 -70 -30 c6 -30 20 -64 40 -60z"/><path d="M190 80 c24 6 34 36 16 54 c-18 18 -46 6 -42 -18 c4 -20 12 -38 26 -36z"/><path d="M40 300 c50 -10 90 30 70 70 c-20 40 -90 30 -90 -10 c0 -30 0 -56 20 -60z"/><path d="M54 318 c30 -6 56 18 42 42 c-12 24 -54 18 -54 -6 c0 -18 0 -32 12 -36z"/></g>
+  <g fill="#244D2E" opacity=".55"><circle cx="230" cy="380" r="40"/><circle cx="60" cy="110" r="30"/><circle cx="250" cy="560" r="36"/></g>
+  <circle class="storm" cx="150" cy="320" r="200" fill="none" stroke="#F5B544" stroke-width="5" stroke-dasharray="14 10"/>
+  <circle cx="150" cy="320" r="235" fill="none" stroke="#CDB9FF" stroke-width="3" opacity=".6"/>
+  <path id="p-me" d="M150 330 c 20 -30 40 -10 30 20 c -10 30 -50 20 -30 -20" fill="none"/>
+  <g data-chase="2" data-r="9" data-sw="3" data-w="300" data-h="600" data-pad="40"></g>
+  <g><circle r="18" fill="rgba(255,255,255,.25)"><animate attributeName="r" values="12;24;12" dur="2.4s" repeatCount="indefinite"/></circle><circle r="10" fill="#fff"/><circle r="6" fill="#F0525A"/><animateMotion dur="10s" repeatCount="indefinite"><mpath href="#p-me"/></animateMotion></g>
+</svg>
+<div class="hud-top"><span class="hud-pill t-predators"><span class="ic gi-wolf " aria-hidden="true"></span>Saalistajat</span><span class="hud-time" data-timer="899">14:59</span></div>
+<div class="hud-reveal"><span class="ic gi-radar " aria-hidden="true"></span>Paljastus <b data-countdown="20">0:20</b></div>
+<div class="hud-bottom"><span class="hud-btn"><span class="ic gi-walkie " aria-hidden="true"></span></span><span class="hud-btn main"><span class="ic gi-claw " aria-hidden="true"></span></span><span class="hud-btn"><span class="ic gi-pawId " aria-hidden="true"></span></span></div>
+<div class="alert" data-alert>
+  <div class="alert-stage"><i class="ring r1"></i><i class="ring r2"></i><span class="alert-disc"><span class="ic alert-head gi-headLynx"></span></span></div>
+  <div class="alert-card"><b class="alert-title">ILVES KÄYTTI OMINAISUUTENSA</b><span class="alert-sub">Ole varuillasi!</span></div>
+</div>
+</div></div></div><ul class="map-legend">
+<li><i class="mdot red"></i>Saalistaja jahtaa</li>
+<li><i class="mdot green"></i>Saalis pakenee</li>
+<li><i class="mdot me"></i>Sinä</li>
+<li><i class="mring"></i>Myrsky</li>
+</ul></div>
+  </div>
+</section>
+
+<section class="band dark" id="pelimuodot">
+  <div class="wrap">
+    <div class="route-line" aria-hidden="true"><svg viewBox="0 0 1000 80" preserveAspectRatio="none"><path d="M20 40 C 180 0 300 80 480 40 S 800 0 980 40"/></svg><i class="wp a"></i><i class="wp b"></i></div>
+    <div class="sec-head"><span class="pin-no" aria-hidden="true"><b>3</b></span><h2 class="h2">Viisi pelimuotoa</h2></div><p class="intro">Pelimuoto kertoo, mitä pelissä tehdään. Isäntä valitsee sen ennen peliä. Saalistuksessa ja Ravintoketjussa on eläimiä. Lipunryöstö on joukkuepeli. Selviytymisessä ja Pistekisassa ei ole joukkueita.</p>
+    <div class="modes">
+      <a class="mode card" href="saalistus.html">
+<div class="mode-top"><span class="disc t-brand xl"><span class="ic gi-wolf " aria-hidden="true"></span></span><div class="team-dots"><span class="dotc t-predators"></span><span class="dotc t-prey"></span></div></div>
+<h3>Saalistus</h3>
+<div class="mode-part"><h4><span class="ion " aria-hidden="true">&#62333;</span>Mitä tehdään</h4><p>Pelaajat jaetaan saalistajiin ja saaliisiin. Saalistajat yrittävät ottaa saaliit kiinni, ja saaliit juoksevat karkuun ja piiloutuvat.</p></div>
+<div class="mode-part"><h4><span class="ic gi-trophy " aria-hidden="true"></span>Kuka voittaa</h4><p>Saalistajat voittavat, jos he nappaavat kaikki saaliit ennen kuin aika loppuu. Muuten saaliit voittavat.</p></div>
+<div class="meta"><span><span class="ic gi-group " aria-hidden="true"></span>6⁠–⁠20 pelaajaa</span><span><span class="ic gi-stopwatch " aria-hidden="true"></span>10⁠–⁠30 min</span></div>
+<span class="more">Lue säännöt <span class="ion " aria-hidden="true">&#61747;</span></span>
+</a>
+      <a class="mode card" href="ravintoketju.html">
+<div class="mode-top"><span class="disc t-brand xl"><span class="ic gi-foodChain " aria-hidden="true"></span></span><div class="team-dots"><span class="dotc t-predators"></span><span class="dotc t-small"></span><span class="dotc t-prey"></span></div></div>
+<h3>Ravintoketju</h3>
+<div class="mode-part"><h4><span class="ion " aria-hidden="true">&#62333;</span>Mitä tehdään</h4><p>Pelaajat jaetaan kolmeen ryhmään: huippupedot, pienpedot ja saaliit. Pienpedot jahtaavat saaliita, ja huippupedot jahtaavat kaikkia muita.</p></div>
+<div class="mode-part"><h4><span class="ic gi-trophy " aria-hidden="true"></span>Kuka voittaa</h4><p>Jokaisella ryhmällä on oma tavoite. Saaliit voittavat, jos ainakin yksi saalis on vapaana, kun aika loppuu.</p></div>
+<div class="meta"><span><span class="ic gi-group " aria-hidden="true"></span>8⁠–⁠24 pelaajaa</span><span><span class="ic gi-stopwatch " aria-hidden="true"></span>15⁠–⁠45 min</span></div>
+<span class="more">Lue säännöt <span class="ion " aria-hidden="true">&#61747;</span></span>
+</a>
+      <a class="mode card" href="lipunryosto.html">
+<div class="mode-top"><span class="disc t-brand xl"><span class="ic gi-flagTorn " aria-hidden="true"></span></span><div class="team-dots"><span class="dotc t-red"></span><span class="dotc t-blue"></span></div></div>
+<h3>Lipunryöstö</h3>
+<div class="mode-part"><h4><span class="ion " aria-hidden="true">&#62333;</span>Mitä tehdään</h4><p>Punaiset ja siniset pelaavat toisiaan vastaan. Kummallakin joukkueella on kartalla tukikohta ja lippu. Varastatte vastustajan lipun ja kannatte sen omaan tukikohtaanne.</p></div>
+<div class="mode-part"><h4><span class="ic gi-trophy " aria-hidden="true"></span>Kuka voittaa</h4><p>Jokainen kotiin tuotu lippu on piste. Joukkue, joka saa ensin tarvittavat pisteet, voittaa.</p></div>
+<div class="meta"><span><span class="ic gi-group " aria-hidden="true"></span>6⁠–⁠30 pelaajaa</span><span><span class="ic gi-stopwatch " aria-hidden="true"></span>10⁠–⁠40 min</span></div>
+<span class="more">Lue säännöt <span class="ion " aria-hidden="true">&#61747;</span></span>
+</a>
+      <a class="mode card" href="selviytyminen.html">
+<div class="mode-top"><span class="disc t-brand xl"><span class="ic gi-heartbeat " aria-hidden="true"></span></span><div class="team-dots"><span class="dotc t-runner"></span></div></div>
+<h3>Selviytyminen</h3>
+<div class="mode-part"><h4><span class="ion " aria-hidden="true">&#62333;</span>Mitä tehdään</h4><p>Juokset karkuun vaaroja, joita peli lähettää kartalle: meteoriitteja, susia, tulipaloa ja myrkkyä. Joukkueita ei ole.</p></div>
+<div class="mode-part"><h4><span class="ic gi-trophy " aria-hidden="true"></span>Kuka voittaa</h4><p>Yritä selvitä mahdollisimman pitkään tai koko asetetun ajan. Yksin pelatessa yksi osuma päättää juoksun.</p></div>
+<div class="meta"><span><span class="ic gi-group " aria-hidden="true"></span>1⁠–⁠20 pelaajaa</span><span><span class="ic gi-stopwatch " aria-hidden="true"></span>5⁠–⁠60 min</span></div>
+<span class="more">Lue säännöt <span class="ion " aria-hidden="true">&#61747;</span></span>
+</a>
+      <a class="mode card" href="pistekisa.html">
+<div class="mode-top"><span class="disc t-brand xl"><span class="ic gi-raceTarget " aria-hidden="true"></span></span><div class="team-dots"><span class="dotc t-runner"></span></div></div>
+<h3>Pistekisa</h3>
+<div class="mode-part"><h4><span class="ion " aria-hidden="true">&#62333;</span>Mitä tehdään</h4><p>Kilpajuoksu kartalla olevaan pisteeseen. Jokainen asettaa vuorollaan pisteen, ja kaikki juoksevat sinne yhtä aikaa.</p></div>
+<div class="mode-part"><h4><span class="ic gi-trophy " aria-hidden="true"></span>Kuka voittaa</h4><p>Ensimmäinen perillä voittaa kierroksen. Eniten kierroksia voittanut voittaa koko pelin.</p></div>
+<div class="meta"><span><span class="ic gi-group " aria-hidden="true"></span>2⁠–⁠20 pelaajaa</span><span><span class="ic gi-stopwatch " aria-hidden="true"></span>15⁠–⁠60 min</span></div>
+<span class="more">Lue säännöt <span class="ion " aria-hidden="true">&#61747;</span></span>
+</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="elaimet">
+  <div class="wrap">
+    <div class="route-line" aria-hidden="true"><svg viewBox="0 0 1000 80" preserveAspectRatio="none"><path d="M20 40 C 180 0 300 80 480 40 S 800 0 980 40"/></svg><i class="wp a"></i><i class="wp b"></i></div>
+    <div class="sec-head"><span class="pin-no" aria-hidden="true"><b>4</b></span><h2 class="h2">Eläimet ja kyvyt</h2></div><p class="intro">Saalistuksessa ja Ravintoketjussa peli arpoo jokaiselle pelaajalle eläimen. Eläimiä on 22, ja jokaisella on kaksi kykyä.</p>
+    <div class="kinds">
+<div class="card kind-card"><span class="disc t-brand md"><span class="ic gi-pawTarget " aria-hidden="true"></span></span><div><h3>Aktiivinen kyky</h3><p>Käytät sen itse painamalla eläinnappia. Useimmat aktiiviset kyvyt toimivat kerran pelissä. Kaikki pelaajat saavat ilmoituksen, kun kykyä käytetään.</p></div></div>
+<div class="card kind-card"><span class="disc t-brand md"><span class="ion " aria-hidden="true">&#62356;</span></span><div><h3>Passiivinen kyky</h3><p>Toimii koko pelin ajan itsestään. Sitä ei tarvitse painaa, eikä siitä ilmoiteta muille.</p></div></div>
+</div>
+    <div class="team-panels"><div class="team-panel t-predators">
+<div class="tp-head"><span class="disc t-predators md"><span class="ic gi-wolf " aria-hidden="true"></span></span><h3>Saalistajat</h3><span class="tp-count">11 eläintä</span></div>
+<div class="tp-grid"><a class="tile" href="elaimet.html#wolf"><span class="disc t-predators lg"><span class="ic gi-headWolf " aria-hidden="true"></span></span><span>Susi</span></a><a class="tile" href="elaimet.html#lynx"><span class="disc t-predators lg"><span class="ic gi-headLynx " aria-hidden="true"></span></span><span>Ilves</span></a><a class="tile" href="elaimet.html#wolverine"><span class="disc t-predators lg"><span class="ic gi-headWolverine " aria-hidden="true"></span></span><span>Ahma</span></a><a class="tile" href="elaimet.html#weasel"><span class="disc t-predators lg"><span class="ic gi-headWeasel " aria-hidden="true"></span></span><span>Lumikko</span></a><a class="tile" href="elaimet.html#bear"><span class="disc t-predators lg"><span class="ic gi-headBear " aria-hidden="true"></span></span><span>Karhu</span></a><a class="tile" href="elaimet.html#fox"><span class="disc t-predators lg"><span class="ic gi-headFox " aria-hidden="true"></span></span><span>Kettu</span></a><a class="tile" href="elaimet.html#otter"><span class="disc t-predators lg"><span class="ic gi-headOtter " aria-hidden="true"></span></span><span>Saukko</span></a><a class="tile" href="elaimet.html#badger"><span class="disc t-predators lg"><span class="ic gi-headBadger " aria-hidden="true"></span></span><span>Mäyrä</span></a><a class="tile" href="elaimet.html#owl"><span class="disc t-predators lg"><span class="ic gi-headOwl " aria-hidden="true"></span></span><span>Pöllö</span></a><a class="tile" href="elaimet.html#eagle"><span class="disc t-predators lg"><span class="ic gi-headEagle " aria-hidden="true"></span></span><span>Kotka</span></a><a class="tile" href="elaimet.html#raccoon-dog"><span class="disc t-predators lg"><span class="ic gi-headRaccoonDog " aria-hidden="true"></span></span><span>Supikoira</span></a></div>
+</div><div class="team-panel t-prey">
+<div class="tp-head"><span class="disc t-prey md"><span class="ic gi-hare " aria-hidden="true"></span></span><h3>Saaliit</h3><span class="tp-count">11 eläintä</span></div>
+<div class="tp-grid"><a class="tile" href="elaimet.html#hedgehog"><span class="disc t-prey lg"><span class="ic gi-headHedgehog " aria-hidden="true"></span></span><span>Siili</span></a><a class="tile" href="elaimet.html#vole"><span class="disc t-prey lg"><span class="ic gi-headVole " aria-hidden="true"></span></span><span>Metsämyyrä</span></a><a class="tile" href="elaimet.html#frog"><span class="disc t-prey lg"><span class="ic gi-headFrog " aria-hidden="true"></span></span><span>Sammakko</span></a><a class="tile" href="elaimet.html#moose"><span class="disc t-prey lg"><span class="ic gi-headMoose " aria-hidden="true"></span></span><span>Hirvi</span></a><a class="tile" href="elaimet.html#boar"><span class="disc t-prey lg"><span class="ic gi-headBoar " aria-hidden="true"></span></span><span>Villisika</span></a><a class="tile" href="elaimet.html#deer"><span class="disc t-prey lg"><span class="ic gi-headDeer " aria-hidden="true"></span></span><span>Peura</span></a><a class="tile" href="elaimet.html#hare"><span class="disc t-prey lg"><span class="ic gi-headHare " aria-hidden="true"></span></span><span>Jänis</span></a><a class="tile" href="elaimet.html#squirrel"><span class="disc t-prey lg"><span class="ic gi-headSquirrel " aria-hidden="true"></span></span><span>Orava</span></a><a class="tile" href="elaimet.html#beaver"><span class="disc t-prey lg"><span class="ic gi-headBeaver " aria-hidden="true"></span></span><span>Majava</span></a><a class="tile" href="elaimet.html#capercaillie"><span class="disc t-prey lg"><span class="ic gi-headCapercaillie " aria-hidden="true"></span></span><span>Metso</span></a><a class="tile" href="elaimet.html#jay"><span class="disc t-prey lg"><span class="ic gi-headJay " aria-hidden="true"></span></span><span>Närhi</span></a></div>
+</div></div>
+    <p class="center"><a class="btn violet" href="elaimet.html"><span class="ic gi-pawId " aria-hidden="true"></span>Kaikki eläimet ja kyvyt</a></p>
+  </div>
+</section>
+
+<section class="band dark tour-band" id="sovellus">
+  <div class="wrap">
+    <div class="route-line" aria-hidden="true"><svg viewBox="0 0 1000 80" preserveAspectRatio="none"><path d="M20 40 C 180 0 300 80 480 40 S 800 0 980 40"/></svg><i class="wp a"></i><i class="wp b"></i></div>
+    <div class="sec-head"><span class="pin-no" aria-hidden="true"><b>5</b></span><h2 class="h2">Sovellus kohta kohdalta</h2></div><p class="intro">Tässä sovellus käydään läpi siinä järjestyksessä, jossa sitä käytät. Sovelluksessa on kolme välilehteä: Pelaa, Säännöt ja Tulokset.</p>
+    <div class="tour"><div class="tour-group">
+<h3 class="tour-h">Ennen peliä</h3>
+<ol class="tour-steps"><li class="tour-step">
+<div class="tour-num">1</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-home " aria-hidden="true"></span></span><div><span class="where">Pelaa-välilehti</span><h4>Etusivu</h4><p>Etusivulla on kaksi isoa nappia: Isännöi peli ja Liity koodilla. Sieltä löytyvät myös Miten pelataan ja Kokeile demoa, jossa harjoittelet testipelaajien kanssa.</p></div></div>
+</li><li class="tour-step">
+<div class="tour-num">2</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-map " aria-hidden="true"></span></span><div><span class="where">Isännöi peli</span><h4>Isäntä luo pelin</h4><p>Isäntä valitsee pelimuodon, valmiin tason tai omat asetukset ja merkitsee pelialueen kartalle. Peli saa kuuden merkin koodin.</p></div></div>
+</li><li class="tour-step">
+<div class="tour-num">3</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-chat " aria-hidden="true"></span></span><div><span class="where">Aula</span><h4>Kaverit liittyvät</h4><p>Kaverit liittyvät koodilla, eikä tiliä tarvita. Aulassa voi jutella. Jokainen lukee säännöt ja hyväksyy ne.</p></div></div>
+</li><li class="tour-step">
+<div class="tour-num">4</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-pawId " aria-hidden="true"></span></span><div><span class="where">Roolien arvonta</span><h4>Roolit arvotaan</h4><p>Kaikki pitävät tassua painettuna 5 sekuntia. Sitten näet joukkueesi ja eläimesi, ja peli alkaa 30 sekunnin kuluttua.</p></div></div>
+</li></ol>
+</div><div class="tour-group">
+<h3 class="tour-h">Pelin aikana</h3>
+<ol class="tour-steps"><li class="tour-step">
+<div class="tour-num">5</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-pin " aria-hidden="true"></span></span><div><span class="where">Kartta</span><h4>Kartta</h4><p>Näet itsesi, oman joukkueesi ja pelialueen. Ruudun yläreunasta näet, oletko alueella vai lähellä reunaa.</p></div></div>
+</li><li class="tour-step">
+<div class="tour-num">6</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-claw " aria-hidden="true"></span></span><div><span class="where">Kykynappi</span><h4>Kyvyt</h4><p>Kykynapista käytät eläimesi kyvyn. Kun joku käyttää kykyään, kaikki saavat siitä ilmoituksen.</p></div></div>
+</li><li class="tour-step">
+<div class="tour-num">7</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-walkie " aria-hidden="true"></span></span><div><span class="where">Radio</span><h4>Radio ja karttamerkit</h4><p>Radiossa lähetät joukkueellesi tekstiä, ääniviestejä ja karttamerkkejä, jos isäntä on sallinut sen.</p></div></div>
+</li><li class="tour-step">
+<div class="tour-num">8</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ion " aria-hidden="true">&#62371;</span></span><div><span class="where">Koodinappi</span><h4>Nappaus</h4><p>Saalistaja koskettaa saalista. Saalis näyttää salaisen koodinsa vasemman alakulman napista, ja saalistaja syöttää sen.</p></div></div>
+</li></ol>
+</div><div class="tour-group">
+<h3 class="tour-h">Pelin jälkeen</h3>
+<ol class="tour-steps"><li class="tour-step">
+<div class="tour-num">9</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-trophy " aria-hidden="true"></span></span><div><span class="where">Tulokset</span><h4>Voittaja ja MVP</h4><p>Peli päättyy kaikilla yhtä aikaa. Näet voittajan, pelin MVP:n, pisteesi ja jokaisen reitin kartalla. Isäntä voi aloittaa uuden pelin samalla porukalla.</p></div></div>
+</li></ol>
+</div><div class="tour-group">
+<h3 class="tour-h">Muu sovellus</h3>
+<ol class="tour-steps"><li class="tour-step">
+<div class="tour-num">10</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-scroll " aria-hidden="true"></span></span><div><span class="where">Säännöt-välilehti</span><h4>Säännöt</h4><p>Jokaisen pelimuodon koko säännöt kuvineen sekä kaikki eläimet ja niiden kyvyt.</p></div></div>
+</li><li class="tour-step">
+<div class="tour-num">11</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-medal " aria-hidden="true"></span></span><div><span class="where">Tulokset-välilehti</span><h4>Tulostaulut</h4><p>Kaikkien aikojen paras, viikon paras ja kaverit. Pisteet lasketaan palvelimella.</p></div></div>
+</li><li class="tour-step">
+<div class="tour-num">12</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-person " aria-hidden="true"></span></span><div><span class="where">Profiilikuva</span><h4>Profiili</h4><p>Paina etusivulla profiilikuvaasi. Siellä ovat Tilastot ja reittikartta, Omat pelit, Kaverit, Nimimerkki ja tili, Äänet ja ilmoitukset sekä Sijainti ja yksityisyys.</p></div></div>
+</li><li class="tour-step">
+<div class="tour-num">13</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-results " aria-hidden="true"></span></span><div><span class="where">Tilastot</span><h4>Tilastot ja reittikartta</h4><p>Jokaisesta pelistä tallentuvat juostu matka, huippunopeus, spurtit, täpärin pako ja pisin jahti. Reittikartalla näet kaikki omat reittisi samalla kartalla.</p></div></div>
+</li><li class="tour-step">
+<div class="tour-num">14</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ic gi-mapRoute " aria-hidden="true"></span></span><div><span class="where">Omat pelit</span><h4>Pelit uudelleen</h4><p>Omista peleistäsi voit katsoa koko pelin uudelleen oikealla kartalla.</p></div></div>
+</li><li class="tour-step">
+<div class="tour-num">15</div>
+<div class="tour-card"><span class="disc t-brand lg"><span class="ion " aria-hidden="true">&#62623;</span></span><div><span class="where">Kaverit</span><h4>Kaverit</h4><p>Lisää kaveri kaverikoodilla ja kutsu hänet suoraan peliisi.</p></div></div>
+</li></ol>
+</div></div>
+  </div>
+</section>
+
+<section class="band" id="hyva-tietaa">
+  <div class="wrap narrow">
+    <div class="route-line" aria-hidden="true"><svg viewBox="0 0 1000 80" preserveAspectRatio="none"><path d="M20 40 C 180 0 300 80 480 40 S 800 0 980 40"/></svg><i class="wp a"></i><i class="wp b"></i></div>
+    <div class="sec-head"><span class="pin-no" aria-hidden="true"><b>6</b></span><h2 class="h2">Turvallisuus</h2></div><p class="intro">PRIMAL pelataan oikeassa maailmassa. Siksi nämä asiat ovat tärkeitä.</p>
+    <div class="safety"><span class="disc t-brand lg"><span class="ic gi-safety " aria-hidden="true"></span></span><div><h3>Turvallisuus ensin</h3><p>Pelaa vain turvallisella alueella – ei teitä, rautateitä, vesistöjä eikä työmaita.</p></div></div>
+    <ul class="basics">
+      <li class="card"><span class="disc t-brand md"><span class="ic gi-reticle " aria-hidden="true"></span></span><p>Puhelimen sijainti ei koskaan ota ketään kiinni. Kiinniottoon tarvitaan aina kosketus ja koodi.</p></li>
+      <li class="card"><span class="disc t-brand md"><span class="ic gi-stealth " aria-hidden="true"></span></span><p>Sijaintisi näkyy vain saman pelin pelaajille ja vain pelin aikana.</p></li>
+      <li class="card"><span class="disc t-brand md"><span class="ion " aria-hidden="true">&#62182;</span></span><p>Juokse katse eteenpäin. Pysähdy, kun katsot karttaa.</p></li>
+    </ul>
+    <p class="center"><a class="btn violet" href="turvallisuus.html"><span class="ic gi-safety " aria-hidden="true"></span>Kaikki turvallisuusohjeet</a></p>
+  </div>
+</section>
+
+<section class="band dark faq-band" id="kysyttya">
+  <div class="wrap narrow">
+    <div class="route-line" aria-hidden="true"><svg viewBox="0 0 1000 80" preserveAspectRatio="none"><path d="M20 40 C 180 0 300 80 480 40 S 800 0 980 40"/></svg><i class="wp a"></i><i class="wp b"></i></div>
+    <div class="sec-head"><span class="pin-no" aria-hidden="true"><b>7</b></span><h2 class="h2">Usein kysyttyä</h2></div>
+    <div class="faq">
+      <details class="card"><summary>Tarvitsenko tilin?<span class="ion chev" aria-hidden="true">&#62002;</span></summary><p>Et tarvitse. Voit pelata heti vierailijana. Tilin avulla saat pisteesi ja tilastosi talteen, vaikka vaihtaisit puhelinta.</p></details>
+      <details class="card"><summary>Montako pelaajaa tarvitaan?<span class="ion chev" aria-hidden="true">&#62002;</span></summary><p>Saalistus alkaa kolmesta pelaajasta, ja hauskinta se on noin 6⁠–⁠20 pelaajalla. Selviytymistä voi pelata yksinkin, ja Pistekisaan tarvitaan kaksi pelaajaa.</p></details>
+      <details class="card"><summary>Kauanko yksi peli kestää?<span class="ion chev" aria-hidden="true">&#62002;</span></summary><p>Isäntä päättää pelin pituuden. Tavallinen peli kestää 10⁠–⁠30 minuuttia.</p></details>
+      <details class="card"><summary>Mikä on isäntä?<span class="ion chev" aria-hidden="true">&#62002;</span></summary><p>Isäntä on pelaaja, joka luo pelin. Hän valitsee pelimuodon ja asetukset ja merkitsee pelialueen. Isäntä pelaa mukana samalla tavalla kuin muut.</p></details>
+      <details class="card"><summary>Voiko puhelimen sijainti napata minut vahingossa?<span class="ion chev" aria-hidden="true">&#62002;</span></summary><p>Ei voi. Nappaus vaatii aina, että saalistaja koskettaa sinua ja syöttää sinun koodisi omaan puhelimeensa.</p></details>
+      <details class="card"><summary>Näkevätkö muut, missä olen?<span class="ion chev" aria-hidden="true">&#62002;</span></summary><p>Sijaintisi näkyy vain saman pelin pelaajille ja vain pelin aikana. Vastustajat näkevät sinut vain sääntöjen mukaan, esimerkiksi paljastuksissa.</p></details>
+      <details class="card"><summary>Tarvitaanko nettiyhteys?<span class="ion chev" aria-hidden="true">&#62002;</span></summary><p>Tarvitaan. Puhelimet pitävät yhteyttä toisiinsa netin kautta koko pelin ajan.</p></details>
+      <details class="card"><summary>Mikä on ikäraja?<span class="ion chev" aria-hidden="true">&#62002;</span></summary><p>PRIMAL on tarkoitettu 13 vuotta täyttäneille.</p></details>
+    </div>
+  </div>
+  <div class="forest" aria-hidden="true">
+    <span class="ic gi-pines pine p1" aria-hidden="true"></span><span class="ic gi-forest pine p2" aria-hidden="true"></span><span class="ic gi-pines pine p3" aria-hidden="true"></span>
+  </div>
+</section>
+
+<section class="band download night" id="lataa">
+  <div class="stars" aria-hidden="true"><i style="left:0%;top:0%;--d:0.0s"></i><i style="left:37%;top:53%;--d:0.6s"></i><i style="left:74%;top:36%;--d:1.2s"></i><i style="left:11%;top:19%;--d:1.8s"></i><i style="left:48%;top:2%;--d:2.4s"></i><i style="left:85%;top:55%;--d:3.0s"></i><i style="left:22%;top:38%;--d:3.6s"></i><i style="left:59%;top:21%;--d:0.0s"></i><i style="left:96%;top:4%;--d:0.6s"></i><i style="left:33%;top:57%;--d:1.2s"></i><i style="left:70%;top:40%;--d:1.8s"></i><i style="left:7%;top:23%;--d:2.4s"></i><i style="left:44%;top:6%;--d:3.0s"></i><i style="left:81%;top:59%;--d:3.6s"></i><i style="left:18%;top:42%;--d:0.0s"></i><i style="left:55%;top:25%;--d:0.6s"></i><i style="left:92%;top:8%;--d:1.2s"></i><i style="left:29%;top:61%;--d:1.8s"></i><i style="left:66%;top:44%;--d:2.4s"></i><i style="left:3%;top:27%;--d:3.0s"></i><i style="left:40%;top:10%;--d:3.6s"></i><i style="left:77%;top:63%;--d:0.0s"></i><i style="left:14%;top:46%;--d:0.6s"></i><i style="left:51%;top:29%;--d:1.2s"></i><i style="left:88%;top:12%;--d:1.8s"></i><i style="left:25%;top:65%;--d:2.4s"></i></div>
+  <div class="wrap night-in">
+    <div class="howl-logo" role="img" aria-label="PRIMAL">
+<span class="howl-body">
+<img class="howl-base" src="assets/img/logo-base.png" alt="" width="746" height="163">
+<img class="howl-head" src="assets/img/logo-wolf-head-full.png" alt="" width="746" height="163">
+</span>
+</div>
+    <div class="night-text">
+      <img class="app-icon" src="assets/img/app-icon.png" alt="PRIMAL-sovelluksen kuvake" width="512" height="512">
+      <h2 class="h2">Lataa PRIMAL</h2>
+      <p class="intro">PRIMAL tulee pian iPhonelle ja Android-puhelimille.</p>
+      <div class="stores">
+<span class="store"><span class="ion " aria-hidden="true">&#62424;</span><span><small>Tulossa pian</small>App Store</span></span>
+<span class="store"><span class="ion " aria-hidden="true">&#62454;</span><span><small>Tulossa pian</small>Google Play</span></span>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="studio-band" data-in>
+  <div class="sl-snow" aria-hidden="true"><i style="left:92.1%;width:2.0px;height:2.0px;animation-duration:9.6s;animation-delay:-2.9s;opacity:0.69"></i><i style="left:32.9%;width:4.7px;height:4.7px;animation-duration:13.8s;animation-delay:-10.6s;opacity:0.58"></i><i style="left:63.6%;width:5.4px;height:5.4px;animation-duration:14.4s;animation-delay:-3.4s;opacity:0.47"></i><i style="left:69.8%;width:5.5px;height:5.5px;animation-duration:7.5s;animation-delay:-9.6s;opacity:0.53"></i><i style="left:80.7%;width:6.6px;height:6.6px;animation-duration:8.1s;animation-delay:-7.2s;opacity:0.80"></i><i style="left:64.4%;width:5.4px;height:5.4px;animation-duration:12.2s;animation-delay:-12.8s;opacity:0.80"></i><i style="left:33.5%;width:3.9px;height:3.9px;animation-duration:14.5s;animation-delay:-4.7s;opacity:0.34"></i><i style="left:42.8%;width:3.5px;height:3.5px;animation-duration:9.7s;animation-delay:-13.1s;opacity:0.58"></i><i style="left:87.8%;width:5.6px;height:5.6px;animation-duration:7.5s;animation-delay:-3.8s;opacity:0.59"></i><i style="left:42.1%;width:4.5px;height:4.5px;animation-duration:8.7s;animation-delay:-12.7s;opacity:0.28"></i><i style="left:34.4%;width:3.8px;height:3.8px;animation-duration:13.0s;animation-delay:-12.9s;opacity:0.56"></i><i style="left:40.6%;width:2.8px;height:2.8px;animation-duration:9.6s;animation-delay:-5.1s;opacity:0.50"></i><i style="left:53.2%;width:3.7px;height:3.7px;animation-duration:12.5s;animation-delay:-3.3s;opacity:0.79"></i><i style="left:86.3%;width:4.3px;height:4.3px;animation-duration:12.7s;animation-delay:-8.9s;opacity:0.56"></i><i style="left:68.9%;width:4.5px;height:4.5px;animation-duration:15.5s;animation-delay:-5.6s;opacity:0.67"></i><i style="left:58.7%;width:3.3px;height:3.3px;animation-duration:10.2s;animation-delay:-4.6s;opacity:0.48"></i><i style="left:87.8%;width:6.0px;height:6.0px;animation-duration:8.0s;animation-delay:-11.5s;opacity:0.30"></i><i style="left:15.4%;width:4.0px;height:4.0px;animation-duration:7.7s;animation-delay:-13.9s;opacity:0.38"></i><i style="left:14.4%;width:5.2px;height:5.2px;animation-duration:11.1s;animation-delay:-8.3s;opacity:0.33"></i><i style="left:88.5%;width:6.6px;height:6.6px;animation-duration:15.0s;animation-delay:-12.4s;opacity:0.79"></i><i style="left:27.5%;width:5.8px;height:5.8px;animation-duration:7.1s;animation-delay:-3.5s;opacity:0.30"></i><i style="left:61.7%;width:2.0px;height:2.0px;animation-duration:9.1s;animation-delay:-10.4s;opacity:0.54"></i><i style="left:23.8%;width:5.4px;height:5.4px;animation-duration:14.9s;animation-delay:-3.3s;opacity:0.47"></i><i style="left:11.8%;width:6.5px;height:6.5px;animation-duration:11.4s;animation-delay:-0.0s;opacity:0.80"></i><i style="left:92.2%;width:5.2px;height:5.2px;animation-duration:7.2s;animation-delay:-12.6s;opacity:0.36"></i><i style="left:56.5%;width:6.8px;height:6.8px;animation-duration:13.1s;animation-delay:-3.7s;opacity:0.38"></i></div>
+  <div class="wrap studio-band-in">
+    <a class="studio-band-logo" href="snowline.html"><img src="assets/img/brand/snowline-white.png" alt="Snowline Games" width="1074" height="666"></a>
+    <div>
+      <p class="studio-band-kicker">PRIMALin tekijä</p>
+      <h2>Snowline Games</h2>
+      <p>Snowline Gamesin idea on pelillistäminen: se tekee liikunnasta, arjesta ja teknisistä asioista pelejä ja tekee myös mobiilipelejä. PRIMAL on studion ensimmäinen peli.</p>
+      <a class="btn light" href="snowline.html"><span class="ion " aria-hidden="true">&#61747;</span>Tutustu Snowline Gamesiin</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <img src="assets/img/eye.png" alt="" width="815" height="596">
+      <p>Ulkona pelattava jahtipeli kavereille.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h3>Peli</h3>
+        <a href="saannot.html">Säännöt</a>
+        <a href="saalistus.html">Saalistus</a>
+        <a href="ravintoketju.html">Ravintoketju</a>
+        <a href="lipunryosto.html">Lipunryöstö</a>
+        <a href="selviytyminen.html">Selviytyminen</a>
+        <a href="pistekisa.html">Pistekisa</a>
+        <a href="elaimet.html">Eläimet ja kyvyt</a>
+      </div>
+      <div>
+        <h3>Tietoa</h3>
+        <a href="turvallisuus.html">Turvallisuus</a>
+        <a href="tietosuoja.html">Tietosuojaseloste</a>
+        <a href="poista-tili.html">Tilin poistaminen</a>
+        <a href="mailto:snowlinegames.contact@gmail.com">Ota yhteyttä</a>
+      </div>
+      <div>
+        <h3>Tekijä</h3>
+        <a class="foot-studio" href="snowline.html"><img src="assets/img/brand/snowline-white.png" alt="Snowline Games" width="1074" height="666"></a>
+        <a href="snowline.html">Snowline Games</a>
+      </div>
+    </div>
+  </div>
+  <p class="copy">© 2026 Snowline Games · PRIMAL</p>
+</footer>
+<script>window.PRIMAL=[{"n":"Susi","i":"headWolf","t":"predators"},{"n":"Ilves","i":"headLynx","t":"predators"},{"n":"Ahma","i":"headWolverine","t":"predators"},{"n":"Lumikko","i":"headWeasel","t":"predators"},{"n":"Karhu","i":"headBear","t":"predators"},{"n":"Kettu","i":"headFox","t":"predators"},{"n":"Saukko","i":"headOtter","t":"predators"},{"n":"Mäyrä","i":"headBadger","t":"predators"},{"n":"Pöllö","i":"headOwl","t":"predators"},{"n":"Kotka","i":"headEagle","t":"predators"},{"n":"Supikoira","i":"headRaccoonDog","t":"predators"},{"n":"Siili","i":"headHedgehog","t":"prey"},{"n":"Metsämyyrä","i":"headVole","t":"prey"},{"n":"Sammakko","i":"headFrog","t":"prey"},{"n":"Hirvi","i":"headMoose","t":"prey"},{"n":"Villisika","i":"headBoar","t":"prey"},{"n":"Peura","i":"headDeer","t":"prey"},{"n":"Jänis","i":"headHare","t":"prey"},{"n":"Orava","i":"headSquirrel","t":"prey"},{"n":"Majava","i":"headBeaver","t":"prey"},{"n":"Metso","i":"headCapercaillie","t":"prey"},{"n":"Närhi","i":"headJay","t":"prey"}];</script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
