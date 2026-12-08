@@ -421,3 +421,19 @@ body.sl { --aurora: #6EE7C8; --night: #050505; background: #000; color: #fff; fo
   .sl-fact h3 { font-size: clamp(17px, min(1.65vw, 2.8vh), 22px); }
   .sl-fact p { font-size: clamp(15px, min(1.3vw, 2.2vh), 18px); }
 }
+
+/* Phones: one fact per row, the icon beside the title and the text across the whole box,
+   so no word runs out of its box. The email fits on one line. */
+@media (max-width: 700px) {
+  .sl-facts { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .sl-fact { grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; row-gap: 10px; padding: 18px; }
+  .sl-fact .sl-icon { grid-row: auto; align-self: center; width: 48px; height: 48px; font-size: 24px; border-radius: 14px; }
+  .sl-fact h3 { margin: 0; font-size: 21px; }
+  .sl-fact p { grid-column: 1 / -1; font-size: 17px; }
+}
+@media (max-width: 480px) {
+  .sl-mail { font-size: 15px; padding: 16px 20px; gap: 10px; max-width: 100%; }
+}
+@media (max-width: 360px) {
+  .sl-mail { font-size: 13.5px; padding: 15px 16px; }
+}
